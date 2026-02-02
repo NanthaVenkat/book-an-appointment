@@ -1,0 +1,159 @@
+.sec_1 {
+  background-image: url(../images/img_2/bg.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.img_1 img {
+  width: 75%;
+  height: 75%;
+  object-fit: cover;
+  margin-left: auto;
+  margin-right: auto;
+  display: block;
+}
+
+.img_2 img {
+  width: 65%;
+  height: 70%;
+  object-fit: cover;
+  margin-top: 5%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.login_form {
+  margin-top: 15%;
+}
+.login_form img {
+  width: 40%;
+  padding-bottom: 40px;
+}
+
+.login_form input {
+  width: 100%;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 0px solid #737373;
+  background-color: #ffffff;
+  color: #565656;
+  font-size: 15px;
+  letter-spacing: 0.6px;
+}
+
+.login_form input::placeholder {
+  color: #737373;
+  font-size: 15px;
+  letter-spacing: 0.6px;
+  font-weight: 200;
+}
+
+.login_form input:nth-of-type(2) {
+  background-image: url(../images/img_2/view.png);
+  background-position: right 10px center; 
+  background-size: auto;
+  background-repeat: no-repeat;
+  padding-right: 35px; 
+}
+
+
+input[type="checkbox"] {
+  vertical-align: middle; 
+  margin-right: 5px; 
+  width: 16px; 
+  height: 16px;
+  margin-top: 15px;
+}
+
+
+.ForgotPassword {
+  font-size: 17px;
+  color: #0361D0;
+}
+
+
+button#btn_1 {
+  background: #0366d1;
+  width: 100%;
+  color: #fff;
+  border: 0;
+  padding: 15px;
+  margin-top: 0%;
+  font-size: 18px;
+  border-radius: 5px;
+} 
+
+
+.login_form .img_2 {
+  width: 20px;
+  position: absolute;
+  margin-left: 40%;
+  display: block;
+  margin-right: auto;
+  margin-top: 1%;
+}
+@font-face {
+  font-family: 'Helvetica Neue' !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  src: url('assets/fonts/Helvetica-fonts/HelveticaNeueBold.woff') format('woff') !important;
+}
+
+@font-face {
+  font-family: 'Helvetica Neue' !important;
+  font-style: normal !important;
+  font-weight: 500;
+  src: url('assets/fonts/Helvetica-fonts/HelveticaNeueBold.woff') format('woff') !important;
+}
+
+
+.login_form h2 {
+  font-size: 30px;
+  font-weight: 600;
+  padding-bottom: 10px;
+}
+
+.login_form p {
+  padding-bottom: 30px;
+  color: #737373;
+  font-size: 15px;
+  letter-spacing: 0.6px;
+}
+
+button#btn_2 {
+  width: 100%;
+  color: #303030;
+  padding: 15px;
+  margin-top: 5%;
+  font-size: 18px;
+  border-radius: 5px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  background: #f0f8ff00;
+  border: 1px solid #ccc;
+}
+
+.btn_2 img {
+  width: 25px;
+  padding-bottom: 0px;
+}
+
+.sub_txt_1 {
+  text-align: center;
+  padding-top: 20px;
+  font-size: 14px;
+  color: #98989A;
+  letter-spacing: 0.4px;
+}
+
+.sub_span_1 {
+  color: #0366d1;
+  padding-left: 5px;
+  text-decoration: underline;
+  cursor: pointer;
+}
